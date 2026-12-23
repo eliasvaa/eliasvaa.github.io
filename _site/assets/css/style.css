@@ -467,12 +467,12 @@ h3 {
 
 
 .Cplusplus {
-    width: 80%;
+    width: 90%;
     animation: expandCpp 3s;
 }
 
 .CS {
-    width: 85%;
+    width: 100%;
     animation: expandCs 3s;
 }
 
@@ -482,7 +482,7 @@ h3 {
 }
 
 .JS {
-    width: 68%;
+    width: 80%;
     animation: expandJS 3s;
 }
 
@@ -492,7 +492,7 @@ h3 {
 }
 
 .SQL {
-    width: 63%;
+    width: 85%;
     animation: expandSQL 3s;
 }
 
