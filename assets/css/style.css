@@ -467,32 +467,32 @@ h3 {
 
 
 .Cplusplus {
-    width: 80%;
+    width: 90%;
     animation: expandCpp 3s;
 }
 
 .CS {
-    width: 85%;
+    width: 100%;
     animation: expandCs 3s;
 }
 
 .Python {
-    width: 75%;
+    width: 80%;
     animation: expandPy 3s;
 }
 
 .JS {
-    width: 68%;
+    width: 86%;
     animation: expandJS 3s;
 }
 
 .Html {
-    width: 74%;
+    width: 80%;
     animation: expandHtml 3s;
 }
 
 .SQL {
-    width: 63%;
+    width: 83%;
     animation: expandSQL 3s;
 }
 
